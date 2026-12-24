@@ -1,0 +1,44 @@
+{
+  "baseline": {
+    "clean": {
+      "mean": 0.0901639312505722,
+      "sample_sd": 0.0,
+      "n": 3
+    },
+    "difficult": {
+      "mean": 0.05833333358168602,
+      "sample_sd": 0.0,
+      "n": 3
+    }
+  },
+  "mobilenet_aug_p0.4": {
+    "clean": {
+      "mean": 0.8907103935877482,
+      "sample_sd": 0.004732373614216981,
+      "n": 3
+    },
+    "difficult": {
+      "mean": 0.8527777791023254,
+      "sample_sd": 0.009622529722516081,
+      "n": 3
+    }
+  },
+  "mobilenet_plain": {
+    "clean": {
+      "mean": 0.874316930770874,
+      "sample_sd": 0.017062849126050206,
+      "n": 3
+    },
+    "difficult": {
+      "mean": 0.8305555383364359,
+      "sample_sd": 0.012729364790753046,
+      "n": 3
+    }
+  },
+  "hypothesis": {
+    "improvement_percentage_points": 2.2222240765889523,
+    "goal_percentage_points": 5,
+    "augmentation_variant": "mobilenet_aug_p0.4",
+    "goal_met": false
+  }
+}

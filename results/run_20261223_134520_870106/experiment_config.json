@@ -1,0 +1,31 @@
+{
+  "data_root": "data/raw",
+  "manifest": "data/manifest.csv",
+  "results_root": "results_fast",
+  "split_seed": 0,
+  "min_photos_per_class": 50,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "models": [
+    "baseline",
+    "mobilenet_plain",
+    "mobilenet_aug"
+  ],
+  "image_size": 224,
+  "batch_size": 16,
+  "histogram_bins": 16,
+  "epochs": 24,
+  "learning_rate": 0.0001,
+  "pretrained": true,
+  "freeze_backbone": false,
+  "balance_physical_groups": true,
+  "augmentation_probability": 0.4,
+  "validation_wrong_announcement_target": 0.05,
+  "goal_percentage_points": 5,
+  "cpu_threads": 2,
+  "cache_images": true,
+  "mixed_precision": true
+}

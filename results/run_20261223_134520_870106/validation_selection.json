@@ -1,0 +1,5 @@
+{
+  "model": "mobilenet_plain_seed1",
+  "threshold": 0.6073635220527649,
+  "criterion": "most correct monetary announcements, fewer wrong announcements, then validation accuracy"
+}

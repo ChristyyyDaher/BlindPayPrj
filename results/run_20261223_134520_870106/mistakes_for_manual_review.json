@@ -1,0 +1,112 @@
+﻿[
+    {
+        "path":  "LBP_50000/group_06/difficult/difficult_01.jpg",
+        "label":  "LBP_50000",
+        "group":  "LBP_50000/group_06",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "LBP_50000",
+        "predicted":  "LBP_5000",
+        "confidence":  0.9986940026283264,
+        "consequence":  "Signed counting error: -45,000 LBP"
+    },
+    {
+        "path":  "LBP_50000/group_06/difficult/difficult_02.jpg",
+        "label":  "LBP_50000",
+        "group":  "LBP_50000/group_06",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "LBP_50000",
+        "predicted":  "LBP_5000",
+        "confidence":  0.9991098046302795,
+        "consequence":  "Signed counting error: -45,000 LBP"
+    },
+    {
+        "path":  "LBP_50000/group_06/difficult/difficult_03.jpg",
+        "label":  "LBP_50000",
+        "group":  "LBP_50000/group_06",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "LBP_50000",
+        "predicted":  "LBP_5000",
+        "confidence":  0.9908283948898315,
+        "consequence":  "Signed counting error: -45,000 LBP"
+    },
+    {
+        "path":  "LBP_50000/group_06/difficult/difficult_04.jpg",
+        "label":  "LBP_50000",
+        "group":  "LBP_50000/group_06",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "LBP_50000",
+        "predicted":  "LBP_5000",
+        "confidence":  0.9963549375534058,
+        "consequence":  "Signed counting error: -45,000 LBP"
+    },
+    {
+        "path":  "LBP_50000/group_06/difficult/difficult_05.jpg",
+        "label":  "LBP_50000",
+        "group":  "LBP_50000/group_06",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "LBP_50000",
+        "predicted":  "LBP_5000",
+        "confidence":  0.9994242191314697,
+        "consequence":  "Signed counting error: -45,000 LBP"
+    },
+    {
+        "path":  "USD_1/group_07/difficult/difficult_10.jpeg",
+        "label":  "USD_1",
+        "group":  "USD_1/group_07",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "USD_1",
+        "predicted":  "USD_100",
+        "confidence":  0.3178325295448303,
+        "consequence":  "Signed counting error: +99 USD"
+    },
+    {
+        "path":  "USD_5/group_06/difficult/difficult_01.jpg",
+        "label":  "USD_5",
+        "group":  "USD_5/group_06",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "USD_5",
+        "predicted":  "USD_10",
+        "confidence":  0.5075680017471313,
+        "consequence":  "Signed counting error: +5 USD"
+    },
+    {
+        "path":  "USD_10/group_02/difficult/difficult_02.jpg",
+        "label":  "USD_10",
+        "group":  "USD_10/group_02",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "USD_10",
+        "predicted":  "USD_5",
+        "confidence":  0.5205949544906616,
+        "consequence":  "Signed counting error: -5 USD"
+    },
+    {
+        "path":  "USD_10/group_02/difficult/difficult_03.jpg",
+        "label":  "USD_10",
+        "group":  "USD_10/group_02",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "USD_10",
+        "predicted":  "USD_1",
+        "confidence":  0.6486660838127136,
+        "consequence":  "Signed counting error: -9 USD"
+    },
+    {
+        "path":  "USD_10/group_02/difficult/difficult_04.jpg",
+        "label":  "USD_10",
+        "group":  "USD_10/group_02",
+        "condition":  "difficult",
+        "split":  "test",
+        "actual":  "USD_10",
+        "predicted":  "USD_1",
+        "confidence":  0.5953693389892578,
+        "consequence":  "Signed counting error: -9 USD"
+    }
+]

@@ -1,0 +1,7 @@
+{
+  "python": "3.12.3 (main, Dec 15 2026, 18:28:39) [GCC 13.3.0]",
+  "torch": "2.8.0+cu129",
+  "torchvision": "0.23.0+cu129",
+  "cuda_runtime": "12.9",
+  "gpu": "NVIDIA A40"
+}
